@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Canvas Shapes</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: #f0f0f0;
+    }
+    canvas {
+      border: 2px solid black;
+      background: rgb(214, 58, 58);
+    }
+  </style>
+</head>
+<body>
+  <canvas id="myCanvas" width="500" height="400"></canvas>
+
+  <script>
+    const canvas = document.getElementById("myCanvas");
+    const ctx = canvas.getContext("2d");
+
+    ctx.strokeStyle = "black";
+    ctx.lineWidth = 2;
+    ctx.strokeRect(20, 20, 460, 360);
+
+    ctx.fillStyle = "lightblue";
+    ctx.fillRect(40, 40, 100, 60);
+
+    ctx.beginPath();
+    ctx.arc(250, 100, 40, 0, Math.PI * 2);
+    ctx.fillStyle = "orange";
+    ctx.fill();
+    ctx.stroke();
+
+    ctx.beginPath();
+    ctx.moveTo(150, 250);
+    ctx.lineTo(100, 350);
+    ctx.lineTo(200, 350);
+    ctx.closePath();
+    ctx.fillStyle = "green";
+    ctx.fill();
+    ctx.stroke();
+
+    ctx.beginPath();
+    ctx.moveTo(300, 200);
+    ctx.lineTo(450, 300);
+    ctx.strokeStyle = "blue";
+    ctx.lineWidth = 3;
+    ctx.stroke();
+
+    ctx.beginPath();
+    ctx.ellipse(380, 100, 60, 30, 0, 0, Math.PI * 2);
+    ctx.fillStyle = "purple";
+    ctx.fill();
+    ctx.stroke();
+
+    ctx.fillStyle = "black";
+    ctx.font = "20px Arial";
+    ctx.fillText("Canvas Shapes Demo", 150, 380);
+  </script>
+</body>
+</html>

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>College Survey Form</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #74ebd5, #9face6);
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      max-width: 700px;
+      margin: 30px auto;
+      background: #ffffff;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0px 4px 12px rgba(0,0,0,0.25);
+    }
+    h1 {
+      text-align: center;
+      color: #2c3e50;
+      margin-bottom: 10px;
+    }
+    p {
+      text-align: center;
+      color: #34495e;
+      font-size: 14px;
+      margin-bottom: 20px;
+    }
+    label {
+      display: block;
+      margin: 10px 0 5px;
+      font-weight: bold;
+      color: #2e86de;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      margin-bottom: 15px;
+      font-size: 14px;
+      transition: 0.2s;
+    }
+    input:focus, select:focus, textarea:focus {
+      outline: none;
+      border-color: #2e86de;
+      box-shadow: 0px 0px 5px rgba(46,134,222,0.6);
+    }
+    .choices label {
+      display: block;
+      font-weight: normal;
+      margin: 4px 0;
+      color: #16a085;
+    }
+    .btns {
+      text-align: center;
+      margin-top: 15px;
+    }
+    button {
+      padding: 10px 25px;
+      font-size: 15px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .submit {
+      background: #27ae60;
+      color: #fff;
+    }
+    .submit:hover {
+      background: #219150;
+    }
+    .reset {
+      background: #e74c3c;
+      color: #fff;
+      margin-right: 10px;
+    }
+    .reset:hover {
+      background: #c0392b;
+    }
+    @media (max-width: 600px) {
+      .container {
+        width: 92%;
+        padding: 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>College Survey Form</h1>
+    <p>Please share your feedback to help us improve.</p>
+
+    <form>
+      <label for="name">Student Name</label>
+      <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+      <label for="roll">Roll Number</label>
+      <input type="text" id="roll" name="roll" placeholder="Enter your roll number" required>
+
+      <label for="dept">Department</label>
+      <select id="dept" name="dept" required>
+        <option value="">Select</option>
+        <option>CSE</option>
+        <option>ECE</option>
+        <option>EEE</option>
+        <option>MECH</option>
+        <option>CIVIL</option>
+        <option>IT</option>
+      </select>
+
+      <label for="year">Year of Study</label>
+      <select id="year" name="year">
+        <option>1st Year</option>
+        <option>2nd Year</option>
+        <option>3rd Year</option>
+        <option>4th Year</option>
+      </select>
+
+      <label>How do you rate college infrastructure?</label>
+      <div class="choices">
+        <label><input type="radio" name="infra" value="excellent"> Excellent</label>
+        <label><input type="radio" name="infra" value="good"> Good</label>
+        <label><input type="radio" name="infra" value="average"> Average</label>
+        <label><input type="radio" name="infra" value="poor"> Poor</label>
+      </div>
+
+      <label>Which facilities do you use the most?</label>
+      <div class="choices">
+        <label><input type="checkbox" name="facility" value="library"> Library</label>
+        <label><input type="checkbox" name="facility" value="labs"> Laboratories</label>
+        <label><input type="checkbox" name="facility" value="sports"> Sports</label>
+        <label><input type="checkbox" name="facility" value="hostel"> Hostel</label>
+        <label><input type="checkbox" name="facility" value="canteen"> Canteen</label>
+      </div>
+
+      <label for="feedback">Additional Suggestions</label>
+      <textarea id="feedback" name="feedback" rows="4" placeholder="Write your suggestions..."></textarea>
+
+      <div class="btns">
+        <button type="reset" class="reset">Reset</button>
+        <button type="submit" class="submit">Submit</button>
+      </div>
+    </form>
+  </div>
+</body>
+</html>
